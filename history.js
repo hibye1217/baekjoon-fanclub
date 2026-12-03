@@ -16,7 +16,7 @@ async function main(){
 		//if (nxt >= len){ break; }
 
 		const title = result[now].title;
-		const handle = (nxt == len ? "[FINISHED]" : result[nxt].creator);
+		const handle = (nxt == len ? "(Unknown)" : result[nxt].creator);
 		const link = result[now].links;
 
 		const tr = document.createElement('tr');
