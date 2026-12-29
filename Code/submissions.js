@@ -1,20 +1,14 @@
 const problems = [
-{ "id": 25860, "index": "A", "title": "Fitting on the Bed" },
-{ "id": 7273, "index": "B", "title": "Kapitonas Latvija" },
-{ "id": 29640, "index": "C", "title": "Кёрлинг" },
-{ "id": 5880, "index": "D", "title": "Unlocking Blocks" },
-{ "id": 16392, "index": "E", "title": "Racing Around the Alphabet" },
-{ "id": 9382, "index": "F", "title": "Solar Eclipse" },
-{ "id": 23649, "index": "G", "title": "Alice and Path" },
-{ "id": 22790, "index": "H", "title": "Inside Information" },
-{ "id": 14230, "index": "I", "title": "평면 게임" },
-{ "id": 23735, "index": "J", "title": "Two Dots" },
-{ "id": 4100, "index": "K", "title": "Underground Cables" },
-{ "id": 22635, "index": "L", "title": "Artistic Art Museum" },
-{ "id": 21431, "index": "M", "title": "N-угольники" },
-{ "id": 13162, "index": "N", "title": "Flowey's Love" },
-{ "id": 28882, "index": "O", "title": "Бомбы в Восточном Экспрессе" },
-{ "id": 19109, "index": "P", "title": "Rotating Line" }
+{ "id": 16468, "index": "A", "title": "크리스마스 트리 꾸미기" },
+{ "id": 25402, "index": "B", "title": "트리와 쿼리" },
+{ "id": 26074, "index": "C", "title": "곰곰이와 테트리스" },
+{ "id": 34992, "index": "D", "title": "트리 선물하기" },
+{ "id": 32072, "index": "E", "title": "트리 뽑아내기" },
+{ "id": 35418, "index": "F", "title": "트리 복제" },
+{ "id": 33699, "index": "G", "title": "트리오" },
+{ "id": 34086, "index": "H", "title": "트리 이사" },
+{ "id": 34532, "index": "I", "title": "Designing a Tree" },
+{ "id": 35282, "index": "J", "title": "트리와 쿼리 24" }
 ];
 let map = Array();
 problems.forEach(p => { map[p.id] = p.index; });

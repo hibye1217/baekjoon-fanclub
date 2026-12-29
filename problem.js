@@ -10,7 +10,7 @@ async function main(){
 	const result = await callAPI(0, "https://hibye1217.github.io/baekjoon-fanclub/Data/result.json");
 	const len = result.length;
 
-	let res = [];
+	let res = [], text = "";
 	for (let i = 0; i < len; i++){
 		const set = result[i];
 		if (set.problems === undefined){ continue; }
@@ -21,7 +21,7 @@ async function main(){
 		for (let j = 0; j < set.problems.length; j++){
 			const problem = set.problems[j];
 			
-			const id = problem.id;
+			const id = problem.id; text += id + "\n";
 			const index = problem.index;
 			const title = problem.title;
 			
@@ -89,7 +89,7 @@ async function main(){
 		}
 		if (solved[i]){ tr.style.backgroundColor = "#99FF99"; }
 		table.appendChild(tr);
-	}
+	} console.log(text);
 
 	const countTag = document.getElementById('problem-count');
 	countTag.innerHTML = "현재까지 나온 문제 수: " + count;
